@@ -1,0 +1,22 @@
+{
+  "tests": [
+    {
+      "id": "example_home",
+      "url": "https://example.com",
+      "full_page": true
+    },
+    {
+      "id": "example_header",
+      "url": "https://example.com",
+      "selector": "h1",
+      "ignore": [
+        [
+          0,
+          0,
+          500,
+          50
+        ]
+      ]
+    }
+  ]
+}

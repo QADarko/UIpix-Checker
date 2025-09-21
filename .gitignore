@@ -1,0 +1,22 @@
+# Python & Playwright
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+venv/
+build/
+dist/
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# visreg-qa artifacts
+screenshots/current/
+screenshots/diff/
+reports/

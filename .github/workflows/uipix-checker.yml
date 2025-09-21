@@ -1,0 +1,31 @@
+name: uipix-checker
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  visual-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          pip install -e .
+          python -m playwright install --with-deps chromium
+      - name: Baseline (first run only)
+        run: |
+          uipix init
+          uipix snap
+      - name: Test
+        run: |
+          uipix test
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: uipix-checker-report
+          path: reports/

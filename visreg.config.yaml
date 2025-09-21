@@ -1,0 +1,12 @@
+threshold: 0.01
+viewport: { width: 1366, height: 768 }
+
+tests:
+  - id: hero_desktop
+    url: http://localhost:5500/testpage/index.html
+    selector: "#hero"
+
+  - id: hero_mobile_iphone12
+    url: http://localhost:5500/testpage/index.html
+    device: "iPhone 12"
+    selector: "#hero"
